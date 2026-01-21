@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis</title>
+</head>
+<body>
+
+<h2>🧠 User Review Sentiment</h2>
+
+<ul>
+    {% for key, value in sentiment.items() %}
+        <li><strong>{{ key }}</strong>: {{ value }}</li>
+    {% endfor %}
+</ul>
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>

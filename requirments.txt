@@ -1,0 +1,8 @@
+flask
+flask-login
+flask-sqlalchemy
+werkzeug
+pandas
+numpy
+plotly
+textblob
